@@ -69,6 +69,10 @@ We have provided 8 example tasks using Flywheel SDK in Python (and standalone wo
 3. Analysis Tables and Downloads
 4. …
 
+## Extras
+Additional worksheets for less frequent Flywheel admin tasks, stored in `extras/`.
+- `setup_new_study_from_template.ipynb`: set up a new study in Flywheel using a previous study as the template. Creates the project (if needed), copies key project files (`.bidsignore`, `license.txt`, `gears_template*.json`, `bids_explogs_curator.py`, `*_completeness.py`), copies gear rules, and rebuilds the `*_completeness_template.csv` from a pilot session's acquisition names and DICOM counts.
+
 ## Looking for More!
 Check out some of the other useful resources:
 - flywheel gitlab hierarchy curator examples ([here](https://gitlab.com/flywheel-io/scientific-solutions/gears/hierarchy-curator/-/tree/main/examples?ref_type=heads))
